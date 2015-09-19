@@ -1,1 +1,1 @@
-[[List of potential organizers/helpers]]
+[[List of potential organizers helpers]]
