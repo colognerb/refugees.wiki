@@ -1,6 +1,27 @@
 # Resources for IT-interested refugees in the Cologne area
 
+## Events & user groups
+
+Great calendar for many tech events in Cologne:  https://hacken.in/koeln
+
+User groups:
+* Ruby: http://www.colognerb.de/
+* .NET: http://dnug-koeln.de/
+* Javascript: http://colognejs.de/
+* Mobile (iOS, Android, ...):  http://www.mobilecologne.de/
+
+## Local companies, organisations
+
+Companies/oraganisations that might offer internships:
+
+### C#/.NET
+
+* http://cleverbridge.com
+* http://controlexpert.com
+
 ## Online learning resources
+
+
 
 Some general tutorials (different languages available): 
 
@@ -27,12 +48,5 @@ Free books on different programming languages for downloads (some rather exotic)
 https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md
 
 
-## Local companies, organisations
 
-Companies/oraganisations that might offer internships:
-
-### C#/.NET
-
-* http://cleverbridge.com
-* http://controlexpert.com
   
