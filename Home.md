@@ -19,6 +19,15 @@ Companies/oraganisations that might offer internships:
 * http://cleverbridge.com
 * http://controlexpert.com
 
+
+## Universities etc.
+
+* https://kiron.university/ free, online university especially for Refugees
+
+* https://www.th-koeln.de/
+* https://www.h-brs.de/en Hochschule Rhein-Sieg (Bonn)
+
+
 ## Online learning resources
 
 
