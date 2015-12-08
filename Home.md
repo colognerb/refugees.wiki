@@ -48,5 +48,9 @@ Free books on different programming languages for downloads (some rather exotic)
 https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md
 
 
+## General resources for refugees
+
+* http://refugee-guides.soup.io/
+* http://www.workeer.de/ job board for refugees in Germany [German]
 
   
