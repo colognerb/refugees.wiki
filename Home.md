@@ -36,6 +36,8 @@ Some general tutorials (different languages available):
 
 * http://code.org/learn
 * http://www.tutorialspoint.com/java/index.htm
+* https://www.freecodecamp.com  
+Community to learn code for different languages; strong github integration; CodeReview and PairProgramming via Gitter/ [Screenhero](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/How-to-install-Screenhero) available
 
 #### Java
 
