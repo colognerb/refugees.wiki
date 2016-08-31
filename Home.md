@@ -9,6 +9,8 @@ User groups:
 * .NET: http://dnug-koeln.de/
 * Javascript: http://colognejs.de/
 * Mobile (iOS, Android, ...):  http://www.mobilecologne.de/
+* DevHouse Friday (general programming and nerd culture) http://www.meetup.com/de-DE/DevHouseFriday-Chillout/
+* Webmontag (Web, Tech, Netzpolitik, ...) http://webmontag-koeln.de/
 
 ## Local companies, organisations
 
